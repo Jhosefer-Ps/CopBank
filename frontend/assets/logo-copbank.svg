@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="CopBank">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e4b"/>
+      <stop offset="0.55" stop-color="#123a7a"/>
+      <stop offset="1" stop-color="#1e6fd9"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd75e"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.55">
+      <stop offset="0" stop-color="#4f9cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4f9cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="96" fill="url(#glow)"/>
+
+  <!-- Halo do emblema -->
+  <circle cx="256" cy="212" r="128" fill="#ffffff" opacity="0.06"/>
+  <circle cx="256" cy="212" r="108" fill="#ffffff" opacity="0.08"/>
+
+  <!-- Emblema: prédio de banco -->
+  <g transform="translate(256 212)">
+    <g fill="#ffffff">
+      <!-- Bandeira no topo -->
+      <rect x="-4" y="-118" width="8" height="18" rx="3"/>
+      <path d="M4 -118 L46 -110 L4 -98 Z" fill="url(#coin)"/>
+
+      <!-- Telhado -->
+      <path d="M-96 -14 L0 -62 L96 -14 L96 -2 L-96 -2 Z"/>
+      <rect x="-106" y="-6" width="212" height="14" rx="7"/>
+
+      <!-- Colunas -->
+      <rect x="-82" y="14" width="22" height="82" rx="8"/>
+      <rect x="-36" y="14" width="22" height="82" rx="8"/>
+      <rect x="14" y="14" width="22" height="82" rx="8"/>
+      <rect x="60" y="14" width="22" height="82" rx="8"/>
+
+      <!-- Base -->
+      <rect x="-96" y="102" width="192" height="16" rx="8"/>
+    </g>
+
+    <!-- Moeda com cifrão -->
+    <g transform="translate(78 -34)">
+      <circle r="40" fill="url(#coin)"/>
+      <circle r="40" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.85"/>
+      <text x="0" y="17" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="52" font-weight="bold" fill="#7a4a00">$</text>
+    </g>
+  </g>
+
+  <!-- Nome -->
+  <text x="256" y="412" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="64" font-weight="bold" letter-spacing="2"
+        fill="#ffffff">Cop<tspan fill="#7fb8ff">Bank</tspan></text>
+
+  <!-- Slogan -->
+  <text x="256" y="448" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="20" letter-spacing="4"
+        fill="#bcd6ff">SEU BANCO DIGITAL</text>
+</svg>

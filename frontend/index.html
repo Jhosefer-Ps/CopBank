@@ -5,9 +5,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CopBank</title>
+    <link rel="icon" href="./assets/favicon.svg">
+    <link rel="stylesheet" href="./src/css/index.css">
+    <title> CopBank </title>
 </head>
 <body>
-    
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container nav">
+            <a class="nav-logo" href="#inicio">
+                <img src="./assets/logo-copbank.svg" alt="Logo CopBank">
+                <span>Cop<em>Bank</em></span>
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="#seguranca">Segurança</a></li>
+                    <li><a href="./src/pages/conta.html">Conta</a></li>
+                </ul>
+            </nav>
+
+            <a class="btn btn-dourado" href="./src/pages/conta.html">Abrir conta</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="container hero-grid">
+            <div>
+                <span class="tag">Seu banco digital</span>
+                <h1>O banco do seu dinheiro, <em>direto no bolso</em>.</h1>
+                <p>
+                    Abra sua conta em minutos, sem tarifa de manutenção.
+                    Cartão, Pix, investimentos e tudo o que você precisa — com a segurança de sempre.
+                </p>
+                <div class="hero-acoes">
+                    <a class="btn btn-dourado" href="./src/pages/conta.html">Abrir minha conta</a>
+                    <a class="btn btn-vazado" href="#recursos">Conhecer recursos</a>
+                </div>
+            </div>
+
+            <div class="cartao" aria-hidden="true">
+                <div class="cartao-topo">
+                    <strong>CopBank</strong>
+                    <div class="cartao-chip"></div>
+                </div>
+                <div class="cartao-numero">5312 •••• •••• 2029</div>
+                <div class="cartao-rodape">
+                    <span>NOME DO CLIENTE</span>
+                    <span>00/00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faixa de números -->
+    <div class="numeros">
+        <div class="container numeros-grid">
+            <div><strong>2M+</strong><span>clientes em todo o Brasil</span></div>
+            <div><strong>R$ 0</strong><span>tarifa de manutenção da conta</span></div>
+            <div><strong>24h</strong><span>suporte humano, todos os dias</span></div>
+        </div>
+    </div>
+
+    <!-- Recursos -->
+    <section id="recursos">
+        <div class="container">
+            <div class="titulo-secao revelar">
+                <h2>Tudo em um só lugar</h2>
+                <p>Feito para o seu dia a dia: simples de usar, fácil de entender.</p>
+            </div>
+
+            <div class="grade">
+                <article class="cartao-func revelar">
+                    <div class="icone">💳</div>
+                    <h3>Cartão sem anuidade</h3>
+                    <p>Crédito ou débito internacional, controle total pelo app e pagamento por aproximação.</p>
+                </article>
+
+                <article class="cartao-func revelar">
+                    <div class="icone">⚡</div>
+                    <h3>Pix instantâneo</h3>
+                    <p>Envie e receba em segundos, agende pagamentos e use o Pix por aproximação.</p>
+                </article>
+
+                <article class="cartao-func revelar">
+                    <div class="icone">📈</div>
+                    <h3>Dinheiro rendendo</h3>
+                    <p>Seu saldo rende automaticamente mais que a poupança. Resgate quando quiser.</p>
+                </article>
+
+                <article class="cartao-func revelar">
+                    <div class="icone">🔒</div>
+                    <h3>Segurança em camadas</h3>
+                    <p>Biometria, token e alertas em tempo real de qualquer movimentação.</p>
+                </article>
+
+                <article class="cartao-func revelar">
+                    <div class="icone">🏦</div>
+                    <h3>Empréstimo justo</h3>
+                    <p>Simule em minutos, com taxas transparentes e parcelas que cabem no orçamento.</p>
+                </article>
+
+                <article class="cartao-func revelar">
+                    <div class="icone">💬</div>
+                    <h3>Suporte de verdade</h3>
+                    <p>Atendimento humano 24h por chat ou telefone. Nada de robô te enrolando.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Segurança -->
+    <section id="seguranca">
+        <div class="container seguranca revelar">
+            <div>
+                <h2>Seu dinheiro protegido de ponta a ponta</h2>
+                <p>Do login à transação, cada camada foi pensada para manter sua conta segura.</p>
+                <a class="btn btn-vazado" href="./src/pages/conta.html">Saiba mais</a>
+            </div>
+            <ul class="lista-check">
+                <li>Criptografia de nível bancário em todos os dados</li>
+                <li>Biometria facial e digital no acesso ao app</li>
+                <li>Notificações instantâneas de cada movimentação</li>
+                <li>Bloqueio e desbloqueio do cartão com um toque</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta">
+        <div class="container revelar">
+            <h2>Pronto para mudar de banco?</h2>
+            <p>Cadastre-se em menos de 5 minutos. Sem burocracia, sem papelada.</p>
+            <a class="btn btn-dourado" href="./src/pages/conta.html">Abrir conta gratuita</a>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container rodape">
+            <span>CopBank — Seu Banco Digital © 2025</span>
+            <ul class="rodape-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+                <li><a href="#seguranca">Segurança</a></li>
+                <li><a href="./src/pages/conta.html">Conta</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="./src/js/index.js"></script>
 </body>
 </html>
